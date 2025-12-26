@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=Mahasiswa
+comment1.params=nim\ nama
+comment1.target=Mahasiswa(java.lang.String,\ java.lang.String)
+comment2.params=mk
+comment2.target=void\ ambilMK(MataKuliah)
+comment3.params=
+comment3.target=void\ tampilMK()
+numComments=4
